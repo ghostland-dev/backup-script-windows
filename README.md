@@ -55,3 +55,9 @@ Note: The comment at the end, # for back up in windows, appears incomplete and m
 
 Please ensure variable names are used with the correct syntax in the tar command (e.g., $backup_file, $vhost, $website_files), and update mysqldump to use the correct syntax for the password (-p$db_pwd).
 
+## Author
+
+**Ismail.M**, Software Engineer & DevOps
+
+- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
+- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
